@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My AI TOT Portfolio · Mohammed Ayman Al-Ansari</title>
+<style>
+:root{color-scheme:dark;--bg:#0d0e10;--tx:#e9ebee;--mu:#8a9099;--ln:rgba(255,255,255,.09);--ln2:rgba(255,255,255,.2);--gl:rgba(255,255,255,.045);--hi:linear-gradient(180deg,#f4f5f7,#98a0aa);--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:radial-gradient(1200px 700px at 78% -8%,#2a2d32 0,transparent 60%),radial-gradient(900px 600px at -5% 110%,#202328 0,transparent 55%),var(--bg);background-attachment:fixed;color:var(--tx);font:16px/1.65 -apple-system,"SF Pro Text","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ic{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.glass{position:relative;background:var(--gl);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border:1px solid var(--ln);border-radius:20px;box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 18px 40px -20px rgba(0,0,0,.7)}
+nav{position:fixed;z-index:50;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:5px;border-radius:999px;max-width:94vw;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--mu);text-decoration:none;font-size:13.5px;padding:7px 13px;border-radius:999px;white-space:nowrap;transition:color .2s,background .2s}
+nav a:hover,nav a.on{color:#fff;background:rgba(255,255,255,.09)}
+section{max-width:1100px;margin:auto;padding:110px 22px 10px}
+.eyebrow{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:600;letter-spacing:-.025em;line-height:1.1;margin:8px 0 10px}
+.lead{color:var(--mu);max-width:560px;margin-bottom:34px}
+#home{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:120px}
+#home h1{font-size:clamp(44px,9vw,104px);font-weight:600;letter-spacing:-.045em;line-height:.98;background:var(--hi);-webkit-background-clip:text;background-clip:text;color:transparent;margin:18px 0 20px}
+#home .who{font-size:clamp(18px,2.4vw,24px)}#home .who span{color:var(--mu)}#home p.lead{margin:16px 0 34px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ln2);color:var(--tx);padding:11px 22px;border-radius:999px;cursor:pointer;font:inherit;font-size:15px;text-decoration:none;background:var(--gl);backdrop-filter:blur(12px);transition:transform .2s,background .2s}
+.btn:hover{background:rgba(255,255,255,.1);transform:translateY(-1px)}.btn.p{background:var(--hi);color:#111;border-color:transparent;font-weight:600}.btn.s{padding:6px 13px;font-size:13px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;margin-top:64px;flex-wrap:wrap;border-top:1px solid var(--ln)}.facts div{flex:1 1 150px;padding:18px 20px 0 0}.facts b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em}.facts span{font-size:13px;color:var(--mu)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{padding:22px;transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-4px);border-color:var(--ln2)}
+.card h3{font-size:17px;font-weight:600;margin:12px 0 4px;letter-spacing:-.01em}.card p{color:var(--mu);font-size:14px}
+.ib{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;border:1px solid var(--ln2);background:rgba(255,255,255,.05)}
+.pc{padding:0;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}.pc .th{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--ln)}.pc .th svg{width:100%;height:100%;display:block;transition:transform .6s}.pc:hover .th svg{transform:scale(1.05)}.pc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}.pc .bd h3{margin-top:8px}
+.chip{display:inline-block;font:11.5px var(--mono);padding:2px 9px;border-radius:99px;border:1px solid var(--ln2);color:var(--mu);margin:8px 6px 0 0}.chip.k{color:var(--tx);background:rgba(255,255,255,.08);margin:0}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:14px;font:12px var(--mono);color:var(--mu)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.filters .btn{padding:6px 15px;font-size:13.5px}.filters .on{background:var(--hi);color:#111;border-color:transparent;font-weight:600}
+.about{display:grid;grid-template-columns:240px 1fr;gap:32px;padding:30px;align-items:start}
+.ph{width:100%;aspect-ratio:4/5;border-radius:16px;overflow:hidden;border:1px solid var(--ln)}.ph svg{width:100%;height:100%;display:block}
+.about h3{font-size:24px;letter-spacing:-.02em}.about h4{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin:20px 0 4px}.about p{color:#c3c7cd}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.gal>div{border-radius:16px;overflow:hidden;border:1px solid var(--ln);cursor:zoom-in;aspect-ratio:1;transition:transform .3s}.gal>div:hover{transform:scale(1.02)}.gal svg{width:100%;height:100%;display:block}
+.tl{border-left:1px solid var(--ln2);margin-left:6px}.tl .it{position:relative;padding:0 0 26px 28px;display:grid;grid-template-columns:96px 1fr;gap:16px}.tl .it::before{content:"";position:absolute;left:-4.5px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--tx)}
+.tl .dt{font:12px var(--mono);color:var(--mu);padding-top:3px}.tl h3{font-size:17px;font-weight:600}.tl p{color:var(--mu);font-size:14px}
+input,textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--ln);color:#fff;border-radius:12px;padding:11px 14px;font:inherit;margin:4px 0 12px;outline:0}input:focus,textarea:focus{border-color:var(--ln2)}label{font-size:13px;color:var(--mu)}textarea{min-height:100px;resize:vertical}
+.ov{position:fixed;inset:0;z-index:100;background:rgba(5,6,8,.65);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:16px}.ov.on{display:flex;animation:f .25s}
+.md{width:min(820px,100%);max-height:90vh;overflow:auto;padding:30px;background:rgba(24,26,29,.82)}.md .cv{width:100%;border-radius:14px;margin-bottom:16px;overflow:hidden;border:1px solid var(--ln)}.md .cv svg{display:block;width:100%;height:auto}
+.x{position:absolute;right:14px;top:14px;z-index:2}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@keyframes f{from{opacity:0}}
+.toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:200;padding:11px 20px;border-radius:99px;display:none;font-size:14px}
+footer{max-width:1100px;margin:60px auto 0;padding:24px 22px 34px;border-top:1px solid var(--ln);color:var(--mu);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:700px){.about{grid-template-columns:1fr}.ph{max-width:200px}.tl .it{grid-template-columns:1fr;gap:2px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-5-9 9"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+<symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4h4l9 4V6L7 10zM19 9v6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5"/></symbol>
+</defs></svg>
+
+<nav class="glass"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#journey">Journey</a><a href="#certs">Certificates</a><a href="#contact">Contact</a></nav>
+
+<section id="home">
+  <span class="eyebrow">AI TOT · Artificial Intelligence Training of Trainers</span>
+  <h1>My AI TOT Portfolio</h1>
+  <div class="who">Mohammed Ayman Al-Ansari <span>· محمد أيمن الأنصاري</span></div>
+  <p class="lead">Learning generative AI tools, then teaching others to use them with judgment: clear prompts, checked outputs, finished work.</p>
+  <div class="row"><a class="btn p" href="#projects">Explore My Work <svg class="ic" width="18" height="18"><use href="#i-arrow"/></svg></a><a class="btn" href="#contact">Contact Me</a></div>
+  <div class="facts" id="facts"></div>
+</section>
+<section id="about" class="rv"><span class="eyebrow">01 / About</span><h2>About Me</h2><div class="glass about" id="aboutBox" style="margin-top:28px"></div></section>
+<section id="skills" class="rv"><span class="eyebrow">02 / Skills</span><h2>Skills</h2><p class="lead">Capabilities practiced in the course modules, and the tools used to practice them.</p><div class="grid" id="skillsBox"></div><div id="toolsBox" style="margin-top:22px"></div></section>
+<section id="projects" class="rv"><span class="eyebrow">03 / Work</span><h2>My Projects</h2><p class="lead">Course assignments and applied projects. Each one lists the tools and the steps behind it.</p><div class="filters" id="flt"></div><div class="grid" id="projBox"></div></section>
+<section id="gallery" class="rv"><span class="eyebrow">04 / Visuals</span><h2>Gallery</h2><p class="lead">Outputs worth looking at closely. Click to enlarge.</p><div class="gal" id="galBox"></div></section>
+<section id="journey" class="rv"><span class="eyebrow">05 / Journey</span><h2>My Journey</h2><p class="lead">The course module by module.</p><div class="tl" id="jBox"></div></section>
+<section id="certs" class="rv"><span class="eyebrow">06 / Credentials</span><h2>Certificates</h2><div class="grid" id="cBox" style="margin-top:28px"></div></section>
+<section id="contact" class="rv"><span class="eyebrow">07 / Contact</span><h2>Contact</h2><p class="lead">Training, collaboration, or a project. Write a few lines.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"><div class="glass card" id="cInfo"></div>
+  <div class="glass card"><label>Your name</label><input id="cn"><label>Message</label><textarea id="cm"></textarea><button class="btn p" onclick="send()">Send message</button></div></div></section>
+<footer><span>Mohammed Ayman Al-Ansari</span><span>Sample content and placeholder artwork</span></footer>
+
+<div class="ov" id="ov"><div class="glass md" id="md"></div></div>
+<div class="toast glass" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic=(n,s=20)=>`<svg class="ic" width="${s}" height="${s}"><use href="#i-${n}"/></svg>`;
+const EMAIL='mohammed.ansari@example.com';
+const CATS=['AI Images','AI Videos','Graphic Design','Presentations','AI Applications','Training Materials','Other Projects'];
+
+/* Placeholder artwork: abstract gray scenes, one per kind */
+let uidn=0;
+function scene(t,s=1){const i=++uidn,o=(s*13)%30,c1='#c9ced6',c2='#9aa1ab',c3='#6a717b',c4='#4a5058',c5='#3b4047';let b='';
+ const bars=(x,y,w,n,g=12)=>Array.from({length:n},(_,k)=>`<rect x="${x}" y="${y+k*g}" width="${w-(k%3)*14}" height="5" rx="2.5" fill="${k?c3:c2}"/>`).join('');
+ if(t=='logo')b=`<circle cx="160" cy="92" r="52" fill="none" stroke="${c1}" stroke-width="2"/><circle cx="160" cy="92" r="40" fill="${c5}"/><path d="M136 116V70l24 28 24-28v46" fill="none" stroke="${c1}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="110" y="162" width="100" height="7" rx="3.5" fill="${c2}"/><rect x="130" y="176" width="60" height="4" rx="2" fill="${c3}"/>`;
+ else if(t=='ad')b=`<rect x="20" y="20" width="280" height="160" rx="12" fill="${c5}"/><rect x="190" y="44" width="52" height="116" rx="14" fill="${c3}"/><rect x="204" y="28" width="24" height="20" rx="5" fill="${c2}"/><rect x="198" y="88" width="36" height="42" rx="4" fill="${c1}"/>${bars(40,54,120,4,14)}<rect x="40" y="130" width="70" height="22" rx="11" fill="${c1}"/><circle cx="256" cy="60" r="${14+o/3}" fill="${c4}"/>`;
+ else if(t=='video')b=`${[0,1,2].map(k=>`<rect x="${26+k*98}" y="50" width="88" height="82" rx="8" fill="${[c4,c5,c4][k]}" stroke="${c3}"/><circle cx="${70+k*98}" cy="${84+k*4}" r="${12+k*3}" fill="${c3}"/><path d="M${34+k*98} 124l22-24 18 16 14-10 16 18z" fill="${c2}" opacity=".6"/>`).join('')}<path d="M148 76l26 14-26 14z" fill="#fff" opacity=".85"/><rect x="26" y="150" width="268" height="6" rx="3" fill="${c4}"/><rect x="26" y="150" width="${110+o*3}" height="6" rx="3" fill="${c1}"/><circle cx="${136+o*3}" cy="153" r="7" fill="#fff"/>`;
+ else if(t=='slides')b=`<rect x="76" y="36" width="190" height="124" rx="8" fill="${c4}" opacity=".6"/><rect x="62" y="30" width="190" height="124" rx="8" fill="${c5}" stroke="${c3}"/><rect x="78" y="44" width="100" height="9" rx="4" fill="${c1}"/>${bars(78,66,80,4)}${[34,52,40,70].map((h,k)=>`<rect x="${178+k*18}" y="${140-h}" width="12" height="${h}" rx="2" fill="${[c3,c2,c3,c1][k]}"/>`).join('')}<rect x="22" y="40" width="30" height="20" rx="3" fill="${c4}"/><rect x="22" y="68" width="30" height="20" rx="3" fill="${c4}"/><rect x="22" y="96" width="30" height="20" rx="3" fill="${c4}"/>`;
+ else if(t=='game')b=`<rect x="40" y="26" width="240" height="148" rx="10" fill="${c5}"/>${Array.from({length:40},(_,k)=>{const x=56+(k%8)*28,y=40+Math.floor(k/8)*26;return `<rect x="${x}" y="${y}" width="22" height="20" rx="4" fill="${(k*7+s)%5==0?c2:c4}"/>`}).join('')}<rect x="${84+o*2}" y="118" width="22" height="20" rx="4" fill="#fff"/><circle cx="224" cy="66" r="9" fill="${c1}"/><rect x="56" y="150" width="${60+o*4}" height="6" rx="3" fill="${c2}"/>`;
+ else if(t=='doc')b=`<rect x="92" y="16" width="136" height="168" rx="8" fill="${c5}" stroke="${c3}"/><rect x="106" y="30" width="70" height="8" rx="4" fill="${c1}"/>${[0,1,2,3].map(k=>`<circle cx="114" cy="${62+k*28}" r="7" fill="none" stroke="${k==2?'#fff':c2}" stroke-width="1.6"/>${k!=2?`<path d="M110 ${62+k*28}l3 3 5-6" stroke="${c1}" fill="none" stroke-width="1.8"/>`:`<path d="M110 ${58+k*28}l8 8M118 ${58+k*28}l-8 8" stroke="#fff" stroke-width="1.6"/>`}<rect x="128" y="${58+k*28}" width="${84-k*8}" height="5" rx="2.5" fill="${c3}"/><rect x="128" y="${68+k*28}" width="${60-k*6}" height="4" rx="2" fill="${c4}"/>`).join('')}`;
+ else if(t=='web')b=`<rect x="34" y="22" width="252" height="156" rx="10" fill="${c5}" stroke="${c3}"/><circle cx="50" cy="36" r="3.5" fill="${c3}"/><circle cx="62" cy="36" r="3.5" fill="${c3}"/><circle cx="74" cy="36" r="3.5" fill="${c3}"/><rect x="92" y="31" width="150" height="10" rx="5" fill="${c4}"/><rect x="48" y="54" width="130" height="12" rx="4" fill="${c1}"/>${bars(48,76,110,3)}<rect x="48" y="114" width="60" height="16" rx="8" fill="${c1}"/><circle cx="238" cy="92" r="30" fill="${c4}"/>${[0,1,2].map(k=>`<rect x="${48+k*78}" y="142" width="70" height="26" rx="6" fill="${c4}"/>`).join('')}`;
+ else if(t=='poster')b=`<rect x="100" y="12" width="120" height="176" rx="8" fill="${c5}" stroke="${c3}"/><circle cx="160" cy="68" r="34" fill="${c3}"/><circle cx="160" cy="68" r="20" fill="none" stroke="${c1}" stroke-width="2"/><path d="M118 120h84" stroke="${c1}" stroke-width="7" stroke-linecap="round"/>${[0,1,2].map(k=>`<circle cx="128" cy="${142+k*14}" r="5" fill="${c2}"/><rect x="140" y="${139+k*14}" width="${60-k*10}" height="5" rx="2.5" fill="${c3}"/>`).join('')}`;
+ else if(t=='portrait')b=`<rect width="320" height="200" fill="${c5}"/><circle cx="160" cy="78" r="36" fill="${c3}"/><path d="M70 200c0-46 40-70 90-70s90 24 90 70z" fill="${c4}"/><circle cx="160" cy="78" r="36" fill="none" stroke="${c2}" opacity=".4"/>`;
+ else if(t=='cert')b=`<rect x="40" y="24" width="240" height="152" rx="8" fill="${c5}" stroke="${c2}"/><rect x="50" y="34" width="220" height="132" rx="4" fill="none" stroke="${c3}" stroke-dasharray="3 4"/><rect x="100" y="52" width="120" height="9" rx="4" fill="${c1}"/><rect x="124" y="70" width="72" height="5" rx="2.5" fill="${c3}"/><rect x="90" y="98" width="140" height="7" rx="3.5" fill="${c2}"/><circle cx="160" cy="140" r="16" fill="none" stroke="${c1}" stroke-width="2"/><path d="M152 154l-4 14 12-6 12 6-4-14" fill="none" stroke="${c1}" stroke-width="1.6"/>`;
+ else b=`<circle cx="${96+o*3}" cy="62" r="20" fill="${c2}" opacity=".8"/><path d="M0 170l70-70 46 42 50-66 84 94z" fill="${c4}"/><path d="M110 170l62-60 60 60z" fill="${c3}"/><path d="M0 170h320v30H0z" fill="${c5}"/>`;
+ return `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f3338"/><stop offset="1" stop-color="#17191c"/></linearGradient><pattern id="p${i}" width="${14+o%9}" height="${14+o%9}" patternUnits="userSpaceOnUse" patternTransform="rotate(${25+s*7})"><path d="M0 0H40" stroke="rgba(255,255,255,.06)"/></pattern></defs><rect width="320" height="200" fill="url(#g${i})"/><rect width="320" height="200" fill="url(#p${i})"/>${b}</svg>`}
+
+const P={
+ profile:{role:'AI Trainer and Digital Content Creator',bio:'I train small teams and individual professionals to use generative AI for everyday work: writing clear prompts, producing images, short videos and presentations, and checking every output against a real source before using it. This portfolio collects what I built during the AI TOT course.',course:'AI TOT is a training-of-trainers program. It covers prompt writing, image, video and audio generation, presentations, social media marketing, browser games, web publishing, and turning these skills into income, ending with a final project.',goals:'Deliver a first public workshop on prompt writing and image generation for small business owners, then extend it into a six-session course with ready exercises and a shared review rubric.',socials:[['LinkedIn','https://linkedin.com'],['Instagram','https://instagram.com'],['GitHub','https://github.com']]},
+ skills:[['Generative AI','spark','Text, image, video and audio generation; choosing the right tool for each task instead of the famous one.'],['Prompt Engineering','code','Role, task, audience, output format, constraints. Rewrite, compare, keep the version that works.'],['AI Image Generation','image','Lighting, camera, style and aspect ratio controls; editing, cleanup and product shots.'],['AI Video Generation','video','Storyboarding, short clips with consistent subjects, voice-over, music and assembly.'],['AI Tools','layers','Comparing the same request across tools; checking price, limits, privacy and usage rights first.'],['AI-Assisted Design','layers','Logos and brand packs, ad layouts, asset export in the right size and format.'],['Digital Content Creation','mega','Marketing posts, product cards, ready replies and a basic social account setup.'],['AI Training & Instructional Design','cap','Turning a task into steps, exercises and review criteria for a trainee group.']],
+ tools:'ChatGPT, Gemini, Claude, Arena, Canva, Adobe Firefly, Photopea, Google Flow, ElevenLabs, Suno, Google Vids, CapCut, Gamma, NotebookLM, Notion, Manus, Cursor, GitHub Pages',
+ projects:[
+ {t:'Nour Coffee brand identity pack',c:'Graphic Design',d:'2026-10-05',tl:'Gemini, ChatGPT, Canva, Arena',s:'logo',desc:'Logo, product ad and logo-on-ad for a fictional coffee roaster. Mini project 1, module 2S.',st:['Write the client brief and the target audience','Generate four logo directions and keep one','Build the product ad with the same palette','Place the logo and check contrast','Export PNG with transparent background and SVG'],r:'A matching logo, ad and color palette, checked for contrast and export formats.'},
+ {t:'30-second product ad',c:'AI Videos',d:'2026-10-19',tl:'Google Flow, ElevenLabs, Suno, Canva Vids',s:'video',desc:'Three 4-second clips, a voice-over and 30 seconds of music cut into one short ad. Mini project 2, module 3S.',st:['Storyboard three scenes with shot type and role','Generate three clips with a consistent subject','Record the voice-over and adjust punctuation and tone','Generate background music for the mood','Assemble, set audio levels, export'],r:'A 30 to 60 second ad with matching look, voice and music.'},
+ {t:'Pitch deck for a language-practice app',c:'Presentations',d:'2026-11-02',tl:'Gamma, Canva, Claude, Notion',s:'slides',desc:'A 9-slide deck covering the problem, the solution and the audience. Mini project 3, module 4S.',st:['Outline the story on one page first','Draft the slides with AI','Edit the text and the order by hand','Check text density and visual balance'],r:'A deck that reads in three minutes, with no slide carrying more than five lines.'},
+ {t:'This portfolio site',c:'AI Applications',d:'2026-11-16',tl:'Code editor, AI assistant, GitHub Pages',s:'web',desc:'A one-page site with about, skills, projects and contact, published on GitHub Pages. Mini project 4, module 8S.',st:['Plan the page sections','Build one section at a time','Test on phone and desktop','Publish with GitHub Pages and open the public link'],r:'A public link that works on phone and desktop.'},
+ {t:'Maze runner browser game',c:'AI Applications',d:'2026-11-09',tl:'Manus, Arena, GitHub Pages',s:'game',desc:'A small HTML game with written rules, one tested bug and a documented fix. Module 7S.',st:['Write the rules in plain words','Generate the first version','Test win and lose conditions','Fix one weakness and log the change','Publish and test the link on a phone'],r:'A playable game with a short change log.'},
+ {t:'Source-checked answer worksheet',c:'Training Materials',d:'2026-09-28',tl:'ChatGPT, Gemini, NotebookLM',s:'doc',desc:'Exercise: compare an AI answer with an official page and mark unsupported claims. Module 0S.',st:['Ask about a product you know well','Open the official source','Mark two claims the source supports','Find one claim with no support and correct it'],r:'A one-page worksheet other trainees can reuse.'},
+ {t:'Restaurant menu photo refresh',c:'AI Images',d:'2026-10-12',tl:'Gemini, Firefly, Photopea',s:'photo',desc:'Updated food photos for a fictional restaurant: cleanup, light and a consistent style. Module 2S.',st:['Pick the three weakest photos','Remove distractions and fix the light','Keep the dish looking natural','Export at menu and social sizes'],r:'Three before and after pairs with consistent color.'},
+ {t:'Three-step workspace guide',c:'Training Materials',d:'2026-10-26',tl:'ChatGPT, Canva, ElevenLabs, CapCut',s:'poster',desc:'A trainer-supplied text turned into a three-step poster and a 25-second explainer video. Module 5S.',st:['Summarize the text into three steps','Design the poster with one image per step','Record a clear voice-over','Ask a colleague to explain the steps back'],r:'A poster and a video that a colleague could follow without the original text.'},
+ {t:'Customer reply pack for a small shop',c:'Other Projects',d:'2026-11-23',tl:'ChatGPT, Gemini, Notion',s:'doc',desc:'Ready replies for price, availability, delivery and returns, tested in a mock chat. Module 6S.',st:['List the five most frequent questions','Write short replies with a personal touch','Remove anything that exposes private data','Run a mock conversation and refine'],r:'A reply sheet that keeps answers fast and consistent.'}],
+ gallery:[['Coffee logo, direction 2','logo'],['Product ad layout','ad'],['Storyboard frames','video'],['Menu photo, before and after','photo'],['Slide cover options','slides'],['Three-step poster','poster'],['Landscape study, golden hour','photo'],['Logo on dark background','logo'],['Ad, social format','ad'],['Game level concept','game'],['Portfolio page draft','web'],['Reference sheet','doc']],
+ journey:[['Week 0','0S · Digital preparation','Course expectations, and checking AI answers against real sources.'],['Week 1','1S · Prompts and tools','Role, task, audience, format, constraints; the same request in two tools.'],['Week 2','2S · Images','Generation, editing, brand identity and assets for digital stores.'],['Week 3','3S · Video and audio','Storyboards, short clips, voice-over, music and simple editing.'],['Week 4','4S · Presentations','Outlines, AI-drafted slides, knowledge management in Notion.'],['Week 5','5S · Tool review','Linking text, image, video and audio steps into two short projects.'],['Week 6','6S · Marketing','Business account setup, a full marketing post, product cards, customer replies.'],['Week 7','7S · Browser games','Rules, code reading, testing, publishing on GitHub Pages.'],['Week 8','8S · Web development','A one-page site, then a live portfolio.'],['Week 9','9S · Income online','Realistic income options and a 30-day test plan, no guaranteed claims.'],['Week 10','10S · Final project','Integrated final output and a shared evaluation rubric.']],
+ certs:[['AI TOT, certificate of completion','AI TOT Program','2026-12','cert'],['Prompt engineering, module 1S','AI TOT Program','2026-10','cert'],['Final project, evaluated','AI TOT Program','2026-12','cert']]};
+let filter='All';
+function render(){
+ $('#facts').innerHTML=[[11,'modules, 0S to 10S'],[4,'mini projects'],[1,'final project'],[P.projects.length,'projects listed']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+ $('#aboutBox').innerHTML=`<div class="ph">${scene('portrait',2)}</div><div><h3>Mohammed Ayman Al-Ansari</h3><p style="color:var(--mu)">${P.profile.role}</p><h4>Bio</h4><p>${P.profile.bio}</p><h4>About the AI TOT course</h4><p>${P.profile.course}</p><h4>Goals</h4><p>${P.profile.goals}</p></div>`;
+ $('#skillsBox').innerHTML=P.skills.map(([t,i,d])=>`<div class="glass card"><div class="ib">${ic(i,18)}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+ $('#toolsBox').innerHTML=`<span class="eyebrow">Toolkit</span><div>${P.tools.split(', ').map(x=>`<span class="chip">${x}</span>`).join('')}</div>`;
+ $('#flt').innerHTML=['All',...CATS].map(c=>`<button class="btn ${c==filter?'on':''}" onclick="filter='${c}';render()">${c}</button>`).join('');
+ $('#projBox').innerHTML=P.projects.map((x,n)=>({x,n})).filter(({x})=>filter=='All'||x.c==filter).map(({x,n})=>`<div class="glass card pc" onclick="proj(${n})"><div class="th">${scene(x.s,n+1)}</div><div class="bd"><div><span class="chip k">${x.c}</span></div><h3>${x.t}</h3><p>${x.desc}</p><div>${chips(x.tl)}</div><div class="meta"><span>${x.d}</span><span style="display:flex;align-items:center;gap:6px;color:var(--tx)">View Project ${ic('arrow',15)}</span></div></div></div>`).join('')||'<div style="color:var(--mu)">No projects in this category yet.</div>';
+ $('#galBox').innerHTML=P.gallery.map(([t,s],n)=>`<div onclick="zoom(${n})" title="${t}">${scene(s,n+30)}</div>`).join('');
+ $('#jBox').innerHTML=P.journey.map(([d,t,x])=>`<div class="it"><div class="dt">${d}</div><div><h3>${t}</h3><p>${x}</p></div></div>`).join('');
+ $('#cBox').innerHTML=P.certs.map(([t,i,d,s],n)=>`<div class="glass card pc" onclick="cert(${n})"><div class="th">${scene(s,n+50)}</div><div class="bd"><h3>${t}</h3><p>${i} · ${d}</p></div></div>`).join('');
+ $('#cInfo').innerHTML=`<div class="ib">${ic('mail',18)}</div><h3>Get in touch</h3><p style="margin:6px 0 14px"><a style="color:var(--tx)" href="mailto:${EMAIL}">${EMAIL}</a></p><div class="row" style="gap:8px">${P.profile.socials.map(([n,u])=>`<a class="btn s" target="_blank" rel="noopener" href="${u}">${ic('link',14)} ${n}</a>`).join('')}</div>`;
+ document.querySelectorAll('.rv').forEach(e=>ob.observe(e))}
+const chips=t=>t.split(', ').map(x=>`<span class="chip">${x}</span>`).join('');
+function open_(h){$('#md').innerHTML=`<button class="btn s x" onclick="closeM()" aria-label="Close">${ic('x',14)}</button>`+h;$('#ov').classList.add('on')}
+function closeM(){$('#ov').classList.remove('on')}
+$('#ov').onclick=e=>{if(e.target.id=='ov')closeM()};
+document.addEventListener('keydown',e=>{if(e.key=='Escape')closeM()});
+function proj(n){const x=P.projects[n];open_(`<div class="cv">${scene(x.s,n+1)}</div><span class="chip k">${x.c}</span><h2 style="margin-top:12px">${x.t}</h2><p class="eyebrow" style="margin-bottom:12px">${x.d}</p><p>${x.desc}</p><h4 class="eyebrow" style="margin:22px 0 4px">Tools</h4>${chips(x.tl)}<h4 class="eyebrow" style="margin:22px 0 6px">Steps</h4><ol style="padding-left:20px;color:#c3c7cd">${x.st.map(l=>`<li style="margin-bottom:4px">${l}</li>`).join('')}</ol><h4 class="eyebrow" style="margin:22px 0 6px">Result</h4><p>${x.r}</p>`)}
+function zoom(n){const [t,s]=P.gallery[n];open_(`<div class="cv">${scene(s,n+30)}</div><h3>${t}</h3>`)}
+function cert(n){const [t,i,d,s]=P.certs[n];open_(`<div class="cv">${scene(s,n+50)}</div><h3>${t}</h3><p style="color:var(--mu)">${i} · ${d}</p>`)}
+function send(){location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Portfolio message from '+$('#cn').value)}&body=${encodeURIComponent($('#cm').value)}`}
+const ob=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.06});
+const links=[...document.querySelectorAll('nav a')];
+addEventListener('scroll',()=>{let c='home';document.querySelectorAll('section').forEach(s=>{if(s.getBoundingClientRect().top<200)c=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+c))},{passive:true});
+render();
+</script>
+</body>
+</html>
